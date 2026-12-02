@@ -1,0 +1,112 @@
+---
+title: "Paul Gray | Swim Coach · Sydney"
+description: "Paul Gray, swim coach in Sydney. Coaching a school development squad and building the Squad Pathway: learn-to-swim designed to get kids squad-ready."
+layout: layouts/base.njk
+eleventyComputed:
+  jsonLd:
+    "@context": "https://schema.org"
+    "@type": "Person"
+    name: "{{ site.name }}"
+    jobTitle: "Swim coach"
+    url: "{{ site.url }}"
+    email: "mailto:{{ site.email }}"
+---
+{# D1: site.homeLead = "pathway" (programme-led). Coach-led home not built yet. #}
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero__inner">
+        <div>
+          <p class="hero__eyebrow">Swim coach · Sydney</p>
+          <h1 class="hero__headline">Swim coach.<br>Building <em>the pathway</em>.</h1>
+          <p class="hero__body">
+            {% if site.nameEmployer -%}
+            I coach the development squad at {{ site.employerFull }},
+            {%- else -%}
+            I coach a development squad at {{ site.employerShort }},
+            {%- endif %} and I'm building a learn-to-swim programme for Inner West families that's designed from the first lesson to get kids squad-ready. It isn't open yet. Register interest and you'll hear first.
+          </p>
+          <div class="hero__actions">
+            <a href="/pathway/" class="btn btn--primary">Register interest →</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+        </div>
+        {% set imgClass = "hero__image" %}{% set imgSizes = "(min-width: 900px) 340px, (min-width: 700px) 38vw, 320px" %}{% set imgPriority = true %}
+        {% include "partials/profile-img.njk" %}
+      </div>
+    </section>
+
+    <section class="credentials" aria-labelledby="cred-heading">
+      <div class="container">
+        <h2 id="cred-heading" class="section-label">Current credentials</h2>
+        <ul class="credentials__grid">
+          {%- for cred in credentials | public %}
+          <li class="cred-badge">
+            <div>
+              <strong class="cred-badge__name">{{ cred.name }}</strong>
+              <span class="cred-badge__issuer">{{ cred.issuer }}</span>
+            </div>
+          </li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="what-heading">
+      <div class="container">
+        <h2 id="what-heading" class="section-heading">What I do.</h2>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">Development squad coaching</summary>
+          <div class="accordion-content">
+            <p>I coach a school development squad: younger swimmers building the aerobic base, stroke mechanics and squad habits they need for the next squad up. Structured sessions, clear standards, and a lot of attention on how each swimmer learns.</p>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">{{ site.programmeName }}: opening {{ site.programmeOpening }}</summary>
+          <div class="accordion-content">
+            <p>A learn-to-swim programme built backwards from what squad coaches need. All four strokes taught properly, plus streamlines, turns, starts and how to read the clock and the set board. Small groups and private lessons in the Inner West. <a class="text-link" href="/pathway/">Find out more →</a></p>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">For coaches and instructors</summary>
+          <div class="accordion-content">
+            <p>I'm putting together a place for coaches, teachers and instructors to share what works on deck: discipline, connection, trust, and the craft side of coaching that accreditation courses don't cover. <a class="text-link" href="/coaches/">Join the waitlist →</a></p>
+          </div>
+        </details>
+
+        {%- if site.showAdults %}
+        {# D7: adult lessons copy goes here if Paul turns showAdults on. TODO(paul): supply copy. #}
+        {%- endif %}
+      </div>
+    </section>
+
+    <section class="teaser" id="notify" aria-labelledby="teaser-heading">
+      <div class="container">
+        <h2 id="teaser-heading" class="teaser__heading">Something for coaches is coming.</h2>
+        <p class="teaser__sub">A place for coaches, teachers and instructors to share what works on deck. Not live yet.</p>
+        <a href="/coaches/" class="btn btn--primary">Join the coach waitlist →</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <h2 id="contact-heading">Get in touch.</h2>
+          <p>Questions about coaching, the {{ site.programmeName }}, or anything else. Email works best, and I'll reply within a few days.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+            </div>
+            <div class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Sydney Inner West
+            </div>
+          </div>
+        </div>
+        <div class="contact__form-wrapper">
+{% include "partials/contact-form.njk" %}
+        </div>
+      </div>
+    </section>

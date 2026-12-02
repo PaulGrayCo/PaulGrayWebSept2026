@@ -1,0 +1,53 @@
+{
+  "lastChecked": "2026-12-02",
+  "lastCheckedLabel": "December 2026",
+  "stats": [
+    { "value": 3, "suffix": " / 14", "label": "Men's records still from the 2009 supersuit era" },
+    { "value": 0, "suffix": " / 14", "label": "Women's supersuit-era records left. The last, the 200 fly, fell in July 2026" },
+    { "value": 4, "suffix": "", "label": "Individual long course world records held by Summer McIntosh: 400 free, 200 fly, 200 IM, 400 IM" }
+  ],
+  "men": [
+    { "event": "50 Free", "name": "Cam McEvoy", "flag": "🇦🇺", "meta": "China Open, Mar 2026 · broke Cielo's 20.91", "badge": "ss 2009", "value": "20.88" },
+    { "event": "100 Free", "name": "Pan Zhanle", "flag": "🇨🇳", "meta": "Paris 2024", "value": "46.40" },
+    { "event": "200 Free", "name": "Paul Biedermann", "flag": "🇩🇪", "meta": "Rome, Jul 2009 · never broken", "badge": "ss 2009", "value": "1:42.00" },
+    { "event": "400 Free", "name": "Lukas Märtens", "flag": "🇩🇪", "meta": "Stockholm, Apr 2025", "value": "3:39.96" },
+    { "event": "800 Free", "name": "Zhang Lin", "flag": "🇨🇳", "meta": "Rome, Jul 2009 · never broken", "badge": "ss 2009", "value": "7:32.12" },
+    { "event": "1500 Free", "name": "Johannes Liebmann", "flag": "🇩🇪", "meta": "Paris, Aug 2026 · set this year", "value": "14:26.79" },
+    { "event": "100 Back", "name": "Thomas Ceccon", "flag": "🇮🇹", "meta": "Budapest, Jun 2022 · broke Peirsol's 52.19", "badge": "ss 2009", "value": "51.60" },
+    { "event": "200 Back", "name": "Aaron Peirsol", "flag": "🇺🇸", "meta": "Rome, Jul 2009 · never broken", "badge": "ss 2009", "value": "1:51.92" },
+    { "event": "100 Breast", "name": "Adam Peaty", "flag": "🇬🇧", "meta": "Gwangju, Jul 2019", "value": "56.88" },
+    { "event": "200 Breast", "name": "Qin Haiyang", "flag": "🇨🇳", "meta": "Fukuoka, Jul 2023", "value": "2:05.48" },
+    { "event": "100 Fly", "name": "Caeleb Dressel", "flag": "🇺🇸", "meta": "Tokyo, Jul 2021", "value": "49.45" },
+    { "event": "200 Fly", "name": "Kristóf Milák", "flag": "🇭🇺", "meta": "Budapest, Jun 2022", "value": "1:50.34" },
+    { "event": "200 IM", "name": "Léon Marchand", "flag": "🇫🇷", "meta": "Singapore, Jul 2025 · broke Lochte's 2011 mark", "value": "1:52.69" },
+    { "event": "400 IM", "name": "Léon Marchand", "flag": "🇫🇷", "meta": "Fukuoka, Jul 2023 · broke Phelps' 4:03.84", "badge": "ss 2008", "value": "4:02.50" }
+  ],
+  "women": [
+    { "event": "50 Free", "name": "Kate Douglass", "flag": "🇺🇸", "meta": "Pan Pacs, Irvine, Aug 2026 · broke her own 23.49 from the heats that morning", "value": "23.19" },
+    { "event": "100 Free", "name": "Marrit Steenbergen", "flag": "🇳🇱", "meta": "Rome, Jun 2026", "value": "51.68" },
+    { "event": "200 Free", "name": "Ariarne Titmus", "flag": "🇦🇺", "meta": "Brisbane, Jun 2024", "value": "1:52.23" },
+    { "event": "400 Free", "name": "Summer McIntosh", "flag": "🇨🇦", "meta": "Victoria, Jun 2025", "value": "3:54.18" },
+    { "event": "800 Free", "name": "Katie Ledecky", "flag": "🇺🇸", "meta": "Fort Lauderdale, May 2025", "value": "8:04.12" },
+    { "event": "1500 Free", "name": "Katie Ledecky", "flag": "🇺🇸", "meta": "Indianapolis, May 2018 · standing 8 years", "value": "15:20.48" },
+    { "event": "100 Back", "name": "Regan Smith", "flag": "🇺🇸", "meta": "Indianapolis, Jun 2024", "value": "57.13" },
+    { "event": "200 Back", "name": "Kaylee McKeown", "flag": "🇦🇺", "meta": "Sydney, Mar 2023", "value": "2:03.14" },
+    { "event": "100 Breast", "name": "Lilly King", "flag": "🇺🇸", "meta": "Budapest, Jul 2017", "value": "1:04.13" },
+    { "event": "200 Breast", "name": "Evgeniia Chikunova", "flag": "🇷🇺", "meta": "Kazan, Apr 2023", "value": "2:17.55" },
+    { "event": "100 Fly", "name": "Gretchen Walsh", "flag": "🇺🇸", "meta": "Fort Lauderdale, May 2026 · 3rd time breaking it in 12 months", "value": "54.33" },
+    { "event": "200 Fly", "name": "Summer McIntosh", "flag": "🇨🇦", "meta": "Montreal, Jul 2026 · broke Liu Zige's 2:01.81", "badge": "ss 2009", "metaAfter": "last one standing", "value": "2:01.65" },
+    { "event": "200 IM", "name": "Summer McIntosh", "flag": "🇨🇦", "meta": "Victoria, Jun 2025", "value": "2:05.70" },
+    { "event": "400 IM", "name": "Summer McIntosh", "flag": "🇨🇦", "meta": "Victoria, Jun 2025", "value": "4:23.65" }
+  ],
+  "openWater": {
+    "men": [
+      { "label": "Men", "name": "Florian Wellbrock", "flag": "🇩🇪", "meta": "Swept 10km, 5km & sprint at 2025 Worlds" },
+      { "name": "Kristóf Rasovszky", "flag": "🇭🇺", "meta": "Reigning Olympic champion" },
+      { "name": "Gregorio Paltrinieri", "flag": "🇮🇹", "meta": "Elder statesman of the trio" }
+    ],
+    "women": [
+      { "label": "Women", "name": "Moesha Johnson", "flag": "🇦🇺", "meta": "Won every 2026 World Cup stop" },
+      { "name": "Ginevra Taddeucci", "flag": "🇮🇹", "meta": "2025 World Cup overall winner" },
+      { "name": "Caroline Jouisse", "flag": "🇫🇷", "meta": "Consistent podium threat" }
+    ]
+  }
+}

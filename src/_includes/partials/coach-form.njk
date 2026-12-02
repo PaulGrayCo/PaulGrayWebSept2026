@@ -1,0 +1,19 @@
+{%- set kitId = site.forms.coachKitId -%}
+<form class="contact-form" id="coachForm"
+  {%- if kitId %} action="https://app.kit.com/forms/{{ kitId }}/subscriptions" method="POST" data-form="kit"{% endif %}
+  data-success="You're on the list. Confirm via the email Kit just sent.">
+  <fieldset class="form-fieldset"{% if not kitId %} disabled{% endif %}>
+    <legend class="visually-hidden">Join the coach community waitlist</legend>
+    <div class="form-row">
+      <label class="form-label" for="cw-name">First name <span class="form-optional">(optional)</span></label>
+      <input type="text" id="cw-name" name="fields[first_name]" autocomplete="given-name">
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="cw-email">Email</label>
+      <input type="email" id="cw-email" name="email_address" autocomplete="email" required>
+    </div>
+    <button type="submit" class="btn btn--primary btn--full">{% if kitId %}Join the waitlist →{% else %}Opening soon{% endif %}</button>
+  </fieldset>
+  <p class="form-consent">No spam. Updates only when there's something ready. I'll only use your details for this list; see the <a href="/privacy/">privacy policy</a>.</p>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>

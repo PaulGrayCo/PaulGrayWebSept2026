@@ -1,0 +1,119 @@
+---
+title: "Swimming World Records & Calendar | Paul Gray"
+description: "Every current long course world record, the major swimming meets coming up, and the swimmers setting the pace. Checked December 2026."
+layout: layouts/base.njk
+permalink: /records/
+mainClass: resources
+---
+    <div class="container">
+      <header class="resources__header">
+        <p class="section-label">Inspiration &amp; Reference</p>
+        <h1>Swimming records &amp; inspiration.</h1>
+        <p>Every current long course world record, the major meets coming up, and some of the swimmers setting the pace right now. Useful for swimmers, parents and coaches who want to know what fast looks like at the top of the sport.</p>
+      </header>
+
+      <section class="resource-group resource-group--spaced" aria-labelledby="swimmers-heading">
+        <h2 id="swimmers-heading">Swimmers to be inspired by</h2>
+        <p class="group-intro">The international competitive swimming landscape features an exceptional generation of athletes routinely shattering world records and sweeping major titles. These swimmers represent the pinnacle of modern swimming across sprint, distance, and medley disciplines.</p>
+
+        {%- set men = swimmers.men | public %}
+        {%- if men | length %}
+        <h3 class="subheading">Elite Men</h3>
+        <ul class="swimmer-grid">
+          {%- for s in men %}{% include "partials/swimmer-card.njk" %}{% endfor %}
+        </ul>
+        {%- endif %}
+
+        {%- set women = swimmers.women | public %}
+        {%- if women | length %}
+        <h3 class="subheading">Elite Women</h3>
+        <ul class="swimmer-grid">
+          {%- for s in women %}{% include "partials/swimmer-card.njk" %}{% endfor %}
+        </ul>
+        {%- endif %}
+      </section>
+
+      <section class="resource-group resource-group--spaced" aria-labelledby="videos-heading">
+        <h2 id="videos-heading">Essential Viewing</h2>
+        <p class="group-intro">Three videos worth your time: how a modern sprint programme gets built, and how fast the 50 and 100 freestyle have moved over the decades.</p>
+        <ul class="video-grid">
+          {%- for v in videos %}
+          <li class="video-item reveal" style="--i: {{ loop.index0 }}">
+            <div class="video-item__embed">
+              <button type="button" class="video-facade" data-yt="{{ v.id }}" data-title="{{ v.title }}" aria-label="Play: {{ v.title }}">
+                <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+                <span class="video-facade__play" aria-hidden="true"></span>
+              </button>
+              <noscript><a class="video-facade__fallback" href="https://www.youtube.com/watch?v={{ v.id }}">Watch on YouTube: {{ v.title }}</a></noscript>
+            </div>
+            <div>
+              <h3 class="video-item__title">{{ v.title }}</h3>
+              <p class="video-item__desc">{{ v.desc }}</p>
+            </div>
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+
+      <section class="resource-group resource-group--spaced" aria-labelledby="calendar-heading">
+        <h2 id="calendar-heading">Major Competition Calendar</h2>
+        <p class="group-intro">Upcoming major international and regional competitions. Dates and venues can change, so always check official sources.</p>
+        <ul class="calendar-list">
+          {%- for ev in calendar | sort(false, true, "sort") %}
+          <li class="calendar-item reveal" style="--i: {{ loop.index0 if loop.index0 < 5 else 5 }}">
+            <div class="calendar-item__text">
+              <span class="calendar-item__name">{{ ev.name }}</span>
+              <span class="calendar-item__meta">{{ ev.meta }}</span>
+            </div>
+            <span class="calendar-item__date">{{ ev.date }}{% if not ev.verified %} <span class="badge-tbc">Dates TBC</span>{% endif %}</span>
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+
+      <div class="lane-rope" aria-hidden="true"></div>
+
+      <header class="resources__header">
+        <p class="section-label">All Current World Records</p>
+        <h2 class="section-heading">Long Course Records.</h2>
+        <p>Every current long course world record. A reference to see what "fast" looks like at the very top of the sport, and how much the record book has moved in recent years.</p>
+      </header>
+
+      <ul class="stat-strip stat-strip--spaced">
+        {%- for stat in records.stats %}
+        <li class="stat-card">
+          <span class="stat-card__num"><span class="count">{{ stat.value }}</span>{{ stat.suffix }}</span>
+          <span class="stat-card__label">{{ stat.label }}</span>
+        </li>
+        {%- endfor %}
+      </ul>
+
+      <section class="resource-group" aria-labelledby="men-heading">
+        <h2 id="men-heading">Men's Individual Records</h2>
+        <ul class="record-list">
+          {%- for r in records.men %}{% include "partials/record-item.njk" %}{% endfor %}
+        </ul>
+      </section>
+
+      <section class="resource-group" aria-labelledby="women-heading">
+        <h2 id="women-heading">Women's Individual Records</h2>
+        <ul class="record-list">
+          {%- for r in records.women %}{% include "partials/record-item.njk" %}{% endfor %}
+        </ul>
+      </section>
+
+      <section class="resource-group" aria-labelledby="ow-heading">
+        <h2 id="ow-heading">Open Water: 10km</h2>
+        <p class="group-intro">There's no official "world record" in open water, because conditions vary too much from race to race. This lists who currently tops the rankings instead.</p>
+        <div class="ow-columns">
+          <ul class="record-list">
+            {%- for r in records.openWater.men %}{% include "partials/record-item.njk" %}{% endfor %}
+          </ul>
+          <ul class="record-list">
+            {%- for r in records.openWater.women %}{% include "partials/record-item.njk" %}{% endfor %}
+          </ul>
+        </div>
+      </section>
+
+      <p class="records-footnote">Checked against World Aquatics ratified records and recent results, <time datetime="{{ records.lastChecked }}">{{ records.lastCheckedLabel }}</time>. Records move fast at this level, so check worldaquatics.com for anything time-sensitive.</p>
+    </div>

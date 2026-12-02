@@ -1,0 +1,16 @@
+{%- set navItems = [
+  { url: "/pathway/", label: site.programmeName },
+  { url: "/records/", label: "Records" },
+  { url: "/resources/", label: "Resources" }
+] -%}
+<header class="nav">
+  <div class="container nav__inner">
+    <a href="/" class="nav__logo"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.name }}<span>{{ site.tagline }}</span></a>
+    <a class="btn btn--primary nav__cta" href="/#contact">Get in touch →</a>
+    <nav class="nav__links" aria-label="Main">
+      {%- for item in navItems %}
+      <a class="nav__link" href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+</header>

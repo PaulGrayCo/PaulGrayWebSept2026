@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+{% include "partials/head.njk" %}
+{%- if jsonLd %}
+  <script type="application/ld+json">{{ jsonLd | dump | safe }}</script>
+{%- endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+{% include "partials/nav.njk" %}
+  <main id="main"{% if mainClass %} class="{{ mainClass }}"{% endif %}>
+{{ content | safe }}
+  </main>
+{% include "partials/footer.njk" %}
+</body>
+</html>

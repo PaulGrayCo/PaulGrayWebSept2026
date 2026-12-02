@@ -1,0 +1,36 @@
+---
+title: "What I Recommend | Paul Gray"
+description: "Coaching tools, courses and swim gear I use and recommend, for coaches, swimmers and parents. Nothing sponsored."
+layout: layouts/base.njk
+permalink: /resources/
+mainClass: resources
+---
+{# TODO(paul): add the Finis 3x100 stopwatch URL; verify the Swim Australia, Swimming Australia, ASCA and Sport Integrity links point to the right course pages; name your gear picks and flip them to public. #}
+    <div class="container">
+      <header class="resources__header">
+        <h1>What I recommend.</h1>
+        <p>Tools, courses and gear I use on deck or in my own coaching development, for coaches and for swimmers and parents. Nothing here is sponsored. If I ever add affiliate links, they'll be labelled.</p>
+      </header>
+
+      {%- for group in resources %}
+      {%- set items = group.items | public %}
+      {%- if items | length %}
+      <section class="resource-group" aria-labelledby="grp-{{ group.id }}">
+        <h2 id="grp-{{ group.id }}">{{ group.group }}</h2>
+        <ul class="resource-list">
+          {%- for item in items %}
+          <li class="resource-item">
+            <div class="resource-item__text">
+              <span class="resource-item__name">{{ item.name }}</span>
+              <span class="resource-item__note">{{ item.note }}</span>
+            </div>
+            {%- if item.url %}
+            <a class="resource-item__link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">View<span class="visually-hidden"> {{ item.name }} (opens in a new tab)</span> →</a>
+            {%- endif %}
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+      {%- endif %}
+      {%- endfor %}
+    </div>

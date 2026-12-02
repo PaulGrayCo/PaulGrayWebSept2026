@@ -1,0 +1,33 @@
+{%- set web3Ready = site.forms.web3formsKey | length -%}
+<form class="contact-form" id="contactForm"
+  {%- if web3Ready %} action="https://api.web3forms.com/submit" method="POST" data-form="web3forms"{% endif %}
+  data-success="Received. I'll be in touch soon.">
+  <fieldset class="form-fieldset"{% if not web3Ready %} disabled{% endif %}>
+    <legend class="visually-hidden">Contact form</legend>
+    <input type="hidden" name="access_key" value="{{ site.forms.web3formsKey }}">
+    <input type="hidden" name="subject" value="New enquiry from paulgray.com.au">
+    <input type="hidden" name="from_name" value="Paul Gray site: contact form">
+    <input type="hidden" name="redirect" value="{{ '/?sent=1#contact' | absoluteUrl(site.url) }}">
+    <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <div class="form-row">
+      <label class="form-label" for="cf-name">Your name</label>
+      <input type="text" id="cf-name" name="name" placeholder="First and last name" autocomplete="name" required>
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="cf-email">Email address</label>
+      <input type="email" id="cf-email" name="email" placeholder="your@email.com" autocomplete="email" required>
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn--primary btn--full">{% if web3Ready %}Send message →{% else %}Opening soon{% endif %}</button>
+  </fieldset>
+  {%- if not web3Ready %}
+  <p class="form-note">The form isn't connected yet. Email me at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  {%- endif %}
+  <p class="form-consent">I'll only use your details to reply. See the <a href="/privacy/">privacy policy</a>.</p>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>

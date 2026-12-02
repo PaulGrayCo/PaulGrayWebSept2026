@@ -1,0 +1,86 @@
+---
+title: "Squad Pathway | Learn-to-Swim to Squad · Paul Gray"
+description: "A learn-to-swim programme for Inner West kids, built to get them squad-ready: all four strokes, turns, starts and squad skills. Opening 2027. Register interest."
+layout: layouts/base.njk
+permalink: /pathway/
+mainClass: page
+---
+{%- set stages = [
+  "Freestyle with proper arm action and breathing. Streamlines from week one.",
+  "Backstroke and breaststroke built properly, with kick standards.",
+  "Butterfly, turns, and first steps reading the pace clock.",
+  "Race skills: starts, turns and finishes, against time standards.",
+  "Squad-ready: all four strokes legal and to a time standard, common squad drills known by name, set board and clock reading sorted."
+] -%}
+    <div class="container">
+      <header class="page__header">
+        <p class="section-label">Inner West, Sydney · Opening {{ site.programmeOpening }}</p>
+        <h1 class="page__title">{{ site.programmeName }}.</h1>
+        <p class="page__intro">A learn-to-swim programme built backwards from what squad coaches need. Kids learn all four strokes properly, and pick up the skills most swimmers only meet when they join a squad: streamlines, turns, starts, and reading the clock and the set board.</p>
+      </header>
+
+      <ul class="stat-strip facts" aria-label="At a glance">
+        <li class="stat-card"><span class="stat-card__text">Small groups + private lessons</span></li>
+        <li class="stat-card"><span class="stat-card__text">30–45 minute lessons</span></li>
+        <li class="stat-card"><span class="stat-card__text">Inner West, venue TBC</span></li>
+        <li class="stat-card"><span class="stat-card__text">Opening {{ site.programmeOpening }}</span></li>
+      </ul>
+
+      <section class="page__section" aria-labelledby="who-heading">
+        <h2 id="who-heading" class="section-heading">Who it's for.</h2>
+        <div class="prose">
+          <p>Kids who are moving into proper freestyle arm action and are ready to learn the other strokes. The programme runs from there to squad-ready. It isn't a babies or water-familiarisation programme.</p>
+          <p>It's built for kids heading towards squad swimming, and it suits kids who swim for health and fitness too. Good mechanics are what make swimming something you can keep doing for life.</p>
+        </div>
+      </section>
+
+      <section class="page__section" aria-labelledby="how-heading">
+        <h2 id="how-heading" class="section-heading">How it works.</h2>
+        <ol class="stages">
+          {%- for stage in stages %}
+          <li class="stage" style="--n: {{ loop.index }}">
+            <span class="stage__num" aria-hidden="true">{{ loop.index }}</span>
+            <span class="visually-hidden">Stage {{ loop.index }}: </span>
+            <p class="stage__desc">{{ stage }}</p>
+          </li>
+          {%- endfor %}
+        </ol>
+
+        <div class="prose-grid">
+          <div>
+            <h3 class="subheading">Moving up</h3>
+            <p>Swimmers move up when they meet the skill standard for their stage and, in the later stages, a time standard. Each stage also adds one squad skill, like reading the pace clock, tested in the water. Nobody moves up on age alone.</p>
+          </div>
+          <div>
+            <h3 class="subheading">Lessons</h3>
+            <p>Small groups are the core of the programme, with private lessons available at every stage. Lessons start at 30 minutes and build to 45 minutes in the later stages, so swimmers are ready for squad-length sessions.</p>
+          </div>
+          <div>
+            <h3 class="subheading">Where, when and cost</h3>
+            <p>Inner West, venue to be confirmed. Opening in {{ site.programmeOpening }}. Pricing will be set before launch; people on the interest list hear first.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="page__section about" aria-labelledby="about-heading">
+        {% set imgClass = "about__image" %}{% set imgSizes = "160px" %}{% set imgPriority = false %}
+        {% include "partials/profile-img.njk" %}
+        <div>
+          <h2 id="about-heading" class="section-heading">About the coach.</h2>
+          {# TODO(paul): approve or rewrite the last sentence. #}
+          <p>I'm Paul Gray. I coach a development squad at {{ site.employerFull if site.nameEmployer else site.employerShort }} and hold Swim Squad Fundamentals accreditation. I swam competitively through school in South Africa, then raced open water. I built this programme because squad coaches keep getting swimmers who can swim, but can't yet train.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="contact" id="register" aria-labelledby="register-heading">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <h2 id="register-heading">Register interest.</h2>
+          <p>Venue, times and pricing are still being set. Join the list and you'll hear first when it opens.</p>
+        </div>
+        <div class="contact__form-wrapper">
+{% include "partials/interest-form.njk" %}
+        </div>
+      </div>
+    </section>
