@@ -1,0 +1,39 @@
+[
+  {
+    "group": "On deck",
+    "id": "deck",
+    "items": [
+      { "name": "Finis 3x100 stopwatch", "note": "Cumulative split mode makes timing several swimmers on your own far less painful.", "url": "", "public": true },
+      { "name": "Whiteboard and dry-erase markers", "note": "Still the fastest way to explain a set poolside.", "url": "", "public": true }
+    ]
+  },
+  {
+    "group": "Learning & accreditation",
+    "id": "learning",
+    "items": [
+      { "name": "Swim Australia: Swim Squad Fundamentals (SSF)", "note": "The entry point into competitive squad coaching in Australia.", "url": "https://swimaustralia.org.au", "public": true },
+      { "name": "Swim Australia Teacher (SAT)", "note": "Foundation accreditation for learn-to-swim teachers.", "url": "https://swimaustralia.org.au", "public": true },
+      { "name": "Australian Swim Coach Course", "note": "The next Swimming Australia coaching course after SSF.", "url": "https://www.swimming.org.au", "public": true },
+      { "name": "ASCA Level 1 (Australian Strength and Conditioning Association)", "note": "The standard entry point in Australia if you want to understand dryland and strength work properly.", "url": "https://www.strengthandconditioning.org", "public": true },
+      { "name": "Sport Integrity Australia eLearning", "note": "Free safeguarding and anti-doping courses. Worth doing whatever level you coach.", "url": "https://www.sportintegrity.gov.au", "public": true }
+    ]
+  },
+  {
+    "group": "Coaching tools",
+    "id": "tools",
+    "items": [
+      { "name": "Kinovea", "note": "Free video analysis. Good enough for stroke breakdown without paying for anything.", "url": "https://www.kinovea.org", "public": true },
+      { "name": "Google Sheets", "note": "Still the simplest way to track times and session plans.", "url": "https://sheets.google.com", "public": true }
+    ]
+  },
+  {
+    "group": "Swim gear",
+    "id": "gear",
+    "items": [
+      { "name": "Goggles", "note": "Low-profile fit, doesn't fog after 45 minutes of drills.", "url": "", "public": false },
+      { "name": "Training fins", "note": "Short-blade, good for technique work without wrecking kick timing.", "url": "", "public": false },
+      { "name": "Paddles", "note": "Small enough for younger swimmers to use without straining the shoulder.", "url": "", "public": false },
+      { "name": "Swim cap", "note": "Silicone, holds up over a full season of daily training.", "url": "", "public": false }
+    ]
+  }
+]

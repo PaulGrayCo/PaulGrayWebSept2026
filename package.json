@@ -1,0 +1,17 @@
+{
+  "name": "paulgray-com-au",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Paul Gray's personal site (paulgray.com.au), built with Eleventy.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

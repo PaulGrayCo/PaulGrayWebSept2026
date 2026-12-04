@@ -1,0 +1,10 @@
+<li class="swimmer-card reveal" style="--i: {{ loop.index0 if loop.index0 < 5 else 5 }}">
+  <div class="swimmer-card__header">
+    <span class="swimmer-card__flag" aria-hidden="true">{{ s.flag }}</span>
+    <div>
+      <h4 class="swimmer-card__name">{{ s.name }}</h4>
+      <span class="swimmer-card__country">{{ s.country }}</span>
+    </div>
+  </div>
+  <p class="swimmer-card__bio">{{ s.bio }}</p>
+</li>

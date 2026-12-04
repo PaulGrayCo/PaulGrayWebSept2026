@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Must match the Worker's name in the Cloudflare dashboard, or a new Worker is created.
+  "name": "paulgrayperformance",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // Eleventy build output (npm run build).
+    "directory": "./_site",
+    // /records/ style URLs, and serve _site/404.html for unknown paths.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

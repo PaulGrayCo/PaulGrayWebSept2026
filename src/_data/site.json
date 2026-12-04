@@ -1,0 +1,19 @@
+{
+  "name": "Paul Gray",
+  "tagline": "Swim Coach · Sydney",
+  "url": "https://paulgray.com.au",
+  "email": "paul@paulgray.com.au",
+  "homeLead": "pathway",
+  "programmeName": "Squad Pathway",
+  "programmeOpening": "2027",
+  "nameEmployer": false,
+  "employerShort": "a Sydney school",
+  "employerFull": "Trinity Grammar School, Summer Hill",
+  "showAdults": false,
+  "social": { "instagram": "", "linkedin": "" },
+  "forms": {
+    "web3formsKey": "b261a1bc-11b7-462d-a6a6-59ea6d12db40",
+    "pathwayKitId": "",
+    "coachKitId": "10276493"
+  }
+}

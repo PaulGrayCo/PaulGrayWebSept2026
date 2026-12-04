@@ -1,0 +1,12 @@
+<li class="record-item">
+  <div class="record-item__text">
+    {%- if r.event %}<span class="record-item__event">{{ r.event }}</span> - {% elif r.label %}<span class="record-item__event">{{ r.label }}</span> - {% endif -%}
+    <span class="record-item__name">{{ r.name }}</span>
+    <span class="record-item__meta"><span aria-hidden="true">{{ r.flag }}</span> {{ r.meta }}
+      {%- if r.badge %} <span class="badge-ss"><span class="visually-hidden">supersuit era, </span>{{ r.badge }}</span>{% endif %}
+      {%- if r.metaAfter %} · {{ r.metaAfter }}{% endif %}</span>
+  </div>
+  {%- if r.value %}
+  <div class="record-item__value">{{ r.value }}</div>
+  {%- endif %}
+</li>

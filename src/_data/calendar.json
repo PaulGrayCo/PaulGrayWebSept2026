@@ -1,0 +1,42 @@
+[
+  {
+    "name": "NSW Long Course Championships",
+    "meta": "Sydney Olympic Park Aquatic Centre",
+    "date": "Mar–Apr 2027",
+    "sort": "2027-03",
+    "verified": false,
+    "source": "https://nsw.swimming.org.au"
+  },
+  {
+    "name": "Australian Swimming Championships",
+    "meta": "Venue to be confirmed",
+    "date": "2027",
+    "sort": "2027-04",
+    "verified": false,
+    "source": "https://www.swimming.org.au"
+  },
+  {
+    "name": "World Aquatics Championships",
+    "meta": "Budapest, Hungary · Long Course",
+    "date": "26 Jun – 18 Jul 2027",
+    "sort": "2027-06-26",
+    "verified": true,
+    "source": "https://www.worldaquatics.com"
+  },
+  {
+    "name": "World Aquatics Swimming World Cup",
+    "meta": "Multiple cities · Short Course",
+    "date": "Oct–Nov 2027",
+    "sort": "2027-10",
+    "verified": false,
+    "source": "https://www.worldaquatics.com"
+  },
+  {
+    "name": "Olympic Games",
+    "meta": "Los Angeles, USA",
+    "date": "Jul 2028",
+    "sort": "2028-07",
+    "verified": false,
+    "source": "https://la28.org"
+  }
+]

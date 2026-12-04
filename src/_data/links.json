@@ -1,0 +1,8 @@
+[
+  { "label": "Squad Pathway: register interest", "url": "/pathway/", "style": "primary" },
+  { "label": "Get in touch", "url": "mailto:paul@paulgray.com.au", "style": "" },
+  { "label": "Coach community waitlist", "url": "/coaches/", "style": "accent" },
+  { "label": "Swimming world records", "url": "/records/", "style": "" },
+  { "label": "What I recommend", "url": "/resources/", "style": "" },
+  { "label": "Homepage", "url": "/", "style": "" }
+]

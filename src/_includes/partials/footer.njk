@@ -1,0 +1,16 @@
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__logo">PAUL GRAY <span>Swim Coach</span></p>
+    <p class="footer__meta">
+      <span>© {{ build.year }} {{ site.name }}</span>
+      <a href="/privacy/">Privacy</a>
+      <a href="/links/">Links</a>
+      {%- if site.social.instagram %}
+      <a href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer">Instagram</a>
+      {%- endif %}
+      {%- if site.social.linkedin %}
+      <a href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      {%- endif %}
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,42 @@
+{%- set kitId = site.forms.pathwayKitId -%}
+<form class="contact-form" id="interestForm"
+  {%- if kitId %} action="https://app.kit.com/forms/{{ kitId }}/subscriptions" method="POST" data-form="kit"{% endif %}
+  data-success="Thanks. Check your inbox to confirm, then you'll hear first when it opens.">
+  <p class="form-helper">Please don't include your child's name. I'll ask for what I need when lessons open.</p>
+  <fieldset class="form-fieldset"{% if not kitId %} disabled{% endif %}>
+    <legend class="visually-hidden">Register interest in the {{ site.programmeName }}</legend>
+    <div class="form-row">
+      <label class="form-label" for="if-name">First name</label>
+      <input type="text" id="if-name" name="fields[first_name]" autocomplete="given-name" required>
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="if-email">Email</label>
+      <input type="email" id="if-email" name="email_address" autocomplete="email" required>
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="if-suburb">Suburb</label>
+      <input type="text" id="if-suburb" name="fields[suburb]" autocomplete="address-level2" required>
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="if-age">Child's age <span class="form-optional">(optional)</span></label>
+      <select id="if-age" name="fields[child_age_band]">
+        <option value="">Choose an age range</option>
+        {%- for band in ["5–6", "7–8", "9–10", "11–12", "13+"] %}
+        <option value="{{ band }}">{{ band }}</option>
+        {%- endfor %}
+      </select>
+    </div>
+    <div class="form-row">
+      <label class="form-label" for="if-stage">Where they're at now <span class="form-optional">(optional)</span></label>
+      <select id="if-stage" name="fields[child_stage]">
+        <option value="">Choose one</option>
+        {%- for stage in ["Learning freestyle arms", "Swims freestyle and one other stroke", "Swims all four strokes", "Already in a squad"] %}
+        <option value="{{ stage }}">{{ stage }}</option>
+        {%- endfor %}
+      </select>
+    </div>
+    <button type="submit" class="btn btn--primary btn--full">{% if kitId %}Register interest →{% else %}Opening soon{% endif %}</button>
+  </fieldset>
+  <p class="form-consent">No spam. You'll hear from me when venue, times and pricing are set. I'll only use your details for this list; see the <a href="/privacy/">privacy policy</a>.</p>
+  <p class="form-status" role="status" aria-live="polite"></p>
+</form>
